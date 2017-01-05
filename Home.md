@@ -131,6 +131,11 @@
 
 * Method: `GET`
 
+* Header: 
+
+    //未登录的不填
+    * `Authorization`: `Bearer 21a0867e86f16fb464e1937b94d44f1w`
+
 * Arguments:
 
     * `channel`: `填写对应的channel id`
