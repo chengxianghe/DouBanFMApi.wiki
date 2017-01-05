@@ -35,7 +35,7 @@
 
 * Response ( `application/json` )
 
-登录成功（`r`的值为`0`）
+登录成功
 
 ```json
 {
